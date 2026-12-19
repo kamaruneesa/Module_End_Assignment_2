@@ -3,6 +3,7 @@
 
 Module End Assignment 2 (MySQL Workbench) — Exploratory Data Analysis on `customer_churn`
 ```
+
 --- Data Cleaning:
 --- Handling Missing Values and Outliers:
 -- 1: WarehouseToHome
@@ -404,5 +405,41 @@ WHERE cc.ChurnStatus = 'Churned'
   
  
    
-## Key SQL Notes & Debugging Takeaways
+# Key SQL Notes & Data Exploration and Analysis
+** -- Retrieve the count of churned and active customers from the dataset.
+| churnStatus |customer_count|
+| :---|---:   |
+|Active | 4680 |
+|Churned | 948 |
+
+-------
+** -- ➢ Display the average tenure and total cashback amount of customers who churned. 
+| avg_tenure|
+| :--------:|
+ |9.7534'|
+
+ -------
+
+** -- ➢ Determine the percentage of churned customers who complained.
+|total_churned| churned_complained|
+|:---|----:|
+|'948'| '508'|
+
+|churnedComplainedPercentage|
+|:---|---:|
+|'53.59'|
+
+-------
+**   -- ➢ Identify the city tier with the highest number of churned customers whose 
+-- preferred order category is Laptop & Accessory. 
+| CityTier| churnedLaptopCustomer|
+|3| '150'|
+--------
+
+
+
+
+
+ 
+
 
